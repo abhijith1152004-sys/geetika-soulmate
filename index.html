@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Geetika 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #111, #2b2b2b);
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(15px);
+      padding: 30px;
+      border-radius: 22px;
+      text-align: center;
+      width: 90%;
+      max-width: 340px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    h2 { margin-bottom: 10px; }
+    p { opacity: 0.85; margin-bottom: 20px; }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 14px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+    }
+
+    #no {
+      position: absolute;
+      background: #444;
+      color: #ccc;
+    }
+  </style>
+</head>
+
+<body>
+
+<audio id="song" loop>
+  <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Chad_Crouch/Arps/Chad_Crouch_-_Shipping_Lanes.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card" onclick="playMusic()">
+  <h2>Geetika 💖</h2>
+  <p>Will you be my soulmate?</p>
+
+  <button class="yes" onclick="yes()">Sure</button>
+  <button class="yes" onclick="yes()">Absolutely</button>
+  <button class="yes" onclick="yes()">Yessss</button>
+</div>
+
+<button id="no">No</button>
+
+<script>
+  const noBtn = document.getElementById("no");
+
+  function moveNo() {
+    noBtn.style.left = Math.random() * (window.innerWidth - 80) + "px";
+    noBtn.style.top = Math.random() * (window.innerHeight - 40) + "px";
+  }
+
+  noBtn.addEventListener("mouseover", moveNo);
+  noBtn.addEventListener("click", moveNo);
+  moveNo();
+
+  function yes() {
+    alert("I knew it 💕");
+  }
+
+  function playMusic() {
+    document.getElementById("song").play();
+  }
+</script>
+
+</body>
+</html>
